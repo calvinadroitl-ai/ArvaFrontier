@@ -432,7 +432,7 @@ export async function bootstrapAuthScreen() {
     notify();
   } catch (err) {
     store.loading = false;
-    store.apiError = err.message || 'Gagal terhubung ke layanan ArvaFrontier.';
+    store.apiError = err.message || 'Gagal terhubung ke layanan TemuTani.';
     notify();
   }
 }

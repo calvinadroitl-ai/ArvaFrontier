@@ -185,7 +185,7 @@ function renderCatalog() {
                 <div style="font-size:13px;color:var(--color-on-surface-variant);">${escapeHtml(f.mainCommodities)}</div>
                 ${
                   (() => {
-                    const waHref = buildWhatsAppUrl(f.phone, `Halo ${f.name}, saya tertarik dengan pasokan komoditas kebun Anda di ArvaFrontier.`);
+                    const waHref = buildWhatsAppUrl(f.phone, `Halo ${f.name}, saya tertarik dengan pasokan komoditas kebun Anda di TemuTani.`);
                     return waHref
                       ? `<a href="${escapeHtml(waHref)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="align-self:flex-start;">
                            ${iconSvg('message', 14)} WhatsApp Kebun
@@ -255,7 +255,7 @@ function renderProductDetail() {
 
   const waHref = buildWhatsAppUrl(
     p.farmerPhone,
-    `Halo ${p.farmerName}, saya ingin bertanya tentang ${p.name} (${formatRupiah(p.price)}/${p.unit}) di ArvaFrontier.`
+    `Halo ${p.farmerName}, saya ingin bertanya tentang ${p.name} (${formatRupiah(p.price)}/${p.unit}) di TemuTani.`
   );
 
   return `
@@ -903,7 +903,7 @@ function renderBuyerOrderCard(ord) {
           (() => {
             const waOrder = buildWhatsAppUrl(
               ord.farmerPhone,
-              `Halo ${ord.farmerName}, saya ingin koordinasi mengenai pesanan ${ord.id} di ArvaFrontier.`
+              `Halo ${ord.farmerName}, saya ingin koordinasi mengenai pesanan ${ord.id} di TemuTani.`
             );
             return waOrder
               ? `<a href="${escapeHtml(waOrder)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
@@ -968,7 +968,7 @@ function renderFavorites() {
                         (() => {
                           const waFav = buildWhatsAppUrl(
                             f.phone,
-                            `Halo ${f.name}, saya ingin konsultasi pasokan B2B melalui ArvaFrontier.`
+                            `Halo ${f.name}, saya ingin konsultasi pasokan B2B melalui TemuTani.`
                           );
                           return waFav
                             ? `<a href="${escapeHtml(waFav)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">

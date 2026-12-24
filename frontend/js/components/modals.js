@@ -805,7 +805,7 @@ function renderAdminVerifyForm(companyId) {
   const verBadge = getVerificationBadgeInfo(partner.verificationStatus);
   const waHref = buildWhatsAppUrl(
     partner.phone,
-    `Halo ${partner.ownerName}, saya Admin ArvaFrontier ingin mengonfirmasi data pendaftaran mitra ${partner.name}.`
+    `Halo ${partner.ownerName}, saya Admin TemuTani ingin mengonfirmasi data pendaftaran mitra ${partner.name}.`
   );
 
   const ownerNorm = String(partner.ownerName || '').trim().toLowerCase();
@@ -1253,7 +1253,7 @@ function renderActiveDrawer(type) {
               (() => {
                 const targetPhone = isFarmer ? ord.buyerPhone : ord.farmerPhone;
                 const targetLabel = isFarmer ? 'Hubungi Pembeli via WhatsApp' : 'Hubungi Petani via WhatsApp';
-                const waUrl = buildWhatsAppUrl(targetPhone, `Halo, terkait pesanan ${ord.id} di ArvaFrontier.`);
+                const waUrl = buildWhatsAppUrl(targetPhone, `Halo, terkait pesanan ${ord.id} di TemuTani.`);
                 return waUrl
                   ? `<a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="align-self:flex-start;margin-top:6px;">
                        ${iconSvg('message', 14)} ${targetLabel}

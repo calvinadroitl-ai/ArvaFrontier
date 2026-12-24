@@ -162,7 +162,7 @@ function renderApp() {
   if (!root) return;
 
   if (store.loading && !store.appState && !store.demoAccounts.length && !store.apiError) {
-    root.innerHTML = `<div style="min-height:100dvh;display:flex;align-items:center;justify-content:center;color:var(--color-on-surface-variant);">Memuat ArvaFrontier...</div>`;
+    root.innerHTML = `<div style="min-height:100dvh;display:flex;align-items:center;justify-content:center;color:var(--color-on-surface-variant);">Memuat TemuTani...</div>`;
     return;
   }
 
@@ -173,7 +173,7 @@ function renderApp() {
           <h1 style="margin:0;font-size:20px;">Layanan Sedang Tidak Tersedia</h1>
           <div class="banner-error"><span>${escapeHtml(store.apiError)}</span></div>
           <p style="margin:0;font-size:14px;color:var(--color-on-surface-variant);">
-            Gagal terhubung ke layanan ArvaFrontier. Silakan coba muat ulang beberapa saat lagi.
+            Gagal terhubung ke layanan TemuTani. Silakan coba muat ulang beberapa saat lagi.
           </p>
           <button type="button" id="btn-retry-boot" class="btn btn-primary">Coba Muat Ulang</button>
         </div>
@@ -317,8 +317,8 @@ function renderApp() {
     <div class="app-layout">
       <aside class="sidebar">
         <div class="brand-lockup">
-          <span class="brand-mark"><img src="assets/images/temutani-logo.svg" alt="Logo ArvaFrontier" width="38" height="38" /></span>
-          <span>ArvaFrontier</span>
+          <span class="brand-mark"><img src="assets/images/temutani-logo.svg" alt="Logo TemuTani" width="38" height="38" /></span>
+          <span>TemuTani</span>
         </div>
 
         <div class="sidebar-role-pill">
@@ -365,8 +365,8 @@ function renderApp() {
         <header class="topbar">
           <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0;">
             <span class="topbar-brand-mobile">
-              <span class="brand-mark"><img src="assets/images/temutani-logo.svg" alt="Logo ArvaFrontier" width="30" height="30" /></span>
-              <span>ArvaFrontier</span>
+              <span class="brand-mark"><img src="assets/images/temutani-logo.svg" alt="Logo TemuTani" width="30" height="30" /></span>
+              <span>TemuTani</span>
             </span>
             <span class="topbar-role-title" style="font-weight:700;">${roleHeaderLabel}</span>
             ${topbarBadge}

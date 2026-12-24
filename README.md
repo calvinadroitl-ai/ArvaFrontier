@@ -1,6 +1,6 @@
-# ArvaFrontier — Versi Proyek Lokal (HTML/CSS/JS + FastAPI + PostgreSQL)
+# TemuTani — Versi Proyek Lokal (HTML/CSS/JS + FastAPI + PostgreSQL)
 
-Paket proyek mandiri untuk menjalankan **ArvaFrontier** secara lokal menggunakan:
+Paket proyek mandiri untuk menjalankan **TemuTani** secara lokal menggunakan:
 - **Frontend**: HTML5, CSS3, dan Vanilla JavaScript (ES Modules)
 - **Backend**: Python **FastAPI** + **psycopg** (v3)
 - **Database**: **PostgreSQL**

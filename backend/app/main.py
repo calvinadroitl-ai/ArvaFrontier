@@ -24,9 +24,9 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="ArvaFrontier API",
+    title="TemuTani API",
     version="2.0.0",
-    description="Backend FastAPI + psycopg3 + PostgreSQL untuk platform B2B ArvaFrontier",
+    description="Backend FastAPI + psycopg3 + PostgreSQL untuk platform B2B TemuTani",
     lifespan=lifespan,
 )
 

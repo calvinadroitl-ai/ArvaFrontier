@@ -22,8 +22,8 @@ export function renderAuthPage() {
     <div class="auth-shell">
       <section class="auth-hero">
         <div class="brand-lockup" style="color:var(--color-sidebar-text);">
-          <span class="brand-mark" style="width:44px;height:44px;"><img src="assets/images/temutani-logo.svg" alt="Logo ArvaFrontier" width="44" height="44" /></span>
-          <span>ArvaFrontier</span>
+          <span class="brand-mark" style="width:44px;height:44px;"><img src="assets/images/temutani-logo.svg" alt="Logo TemuTani" width="44" height="44" /></span>
+          <span>TemuTani</span>
         </div>
 
         <div style="display:flex;flex-direction:column;gap:14px;max-width:520px;">
@@ -54,7 +54,7 @@ export function renderAuthPage() {
         <div class="auth-box ${authTab === 'register' && regRole === 'petani' ? 'auth-box-wide' : ''}">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;margin-bottom:18px;gap:12px;">
             <div>
-              <h2 style="margin:0;font-size:20px;">Akses Platform ArvaFrontier</h2>
+              <h2 style="margin:0;font-size:20px;">Akses Platform TemuTani</h2>
               <p style="margin:4px 0 0;font-size:13px;color:var(--color-on-surface-variant);">
                 Masuk atau daftarkan kebun dan usaha bisnis Anda
               </p>
@@ -300,7 +300,7 @@ function renderRegisterTab() {
 
         <label style="display:flex;align-items:flex-start;gap:10px;font-size:12.5px;line-height:1.5;cursor:pointer;padding:10px 12px;border-radius:var(--radius-md);background:var(--color-surface-subtle);border:1px solid var(--color-outline);">
           <input type="checkbox" id="reg-agreement" name="agreement_accepted" required style="margin-top:2px;width:16px;height:16px;flex-shrink:0;" />
-          <span>Saya menyatakan seluruh data identitas, lahan kebun, rekening, dan foto bukti yang diunggah adalah benar dan bersedia diverifikasi oleh Admin ArvaFrontier.</span>
+          <span>Saya menyatakan seluruh data identitas, lahan kebun, rekening, dan foto bukti yang diunggah adalah benar dan bersedia diverifikasi oleh Admin TemuTani.</span>
         </label>
       `
           : `
@@ -565,7 +565,7 @@ export function bindAuthEvents(rerender) {
           payload,
           regRole === 'petani'
             ? 'Pendaftaran & berkas verifikasi kebun terkirim. Menunggu tinjauan Admin.'
-            : 'Akun baru berhasil didaftarkan. Selamat datang di ArvaFrontier.'
+            : 'Akun baru berhasil didaftarkan. Selamat datang di TemuTani.'
         );
         regDraftPhotos = { ktp: '', farm: '', supporting: '' };
         regDraftPreviews = { ktp: '', farm: '', supporting: '' };

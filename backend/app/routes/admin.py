@@ -479,7 +479,7 @@ def admin_verify_partner(
     background_tasks.add_task(
         dispatch_outbound_notification,
         "partner_verification",
-        f"Status Verifikasi ArvaFrontier: {comp['company_name']}",
+        f"Status Verifikasi TemuTani: {comp['company_name']}",
         f"Status verifikasi akun {comp['company_name']} kini: {payload.status.upper()}. Catatan Admin: {note}",
         comp.get("company_phone") or "",
         (owner_u or {}).get("user_email") or "",

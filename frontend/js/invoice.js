@@ -33,7 +33,7 @@ export function printOrderInvoice(ord) {
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <title>Invoice ${escapeHtml(ord.id)} | ArvaFrontier</title>
+  <title>Invoice ${escapeHtml(ord.id)} | TemuTani</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -198,9 +198,9 @@ export function printOrderInvoice(ord) {
   <div class="sheet">
     <div class="head">
       <div class="brand">
-        <img src="${escapeHtml(logoUrl)}" alt="ArvaFrontier" />
+        <img src="${escapeHtml(logoUrl)}" alt="TemuTani" />
         <div>
-          <h1>ArvaFrontier</h1>
+          <h1>TemuTani</h1>
           <p>Pasar B2B Hasil Panen Segar</p>
         </div>
       </div>
@@ -270,7 +270,7 @@ export function printOrderInvoice(ord) {
     }
 
     <div class="footer-note">
-      <span>Dicetak dari ArvaFrontier pada ${escapeHtml(printedAt)}</span>
+      <span>Dicetak dari TemuTani pada ${escapeHtml(printedAt)}</span>
       <span>Dokumen nota transaksi B2B resmi</span>
     </div>
   </div>
