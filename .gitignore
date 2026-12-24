@@ -1,0 +1,14 @@
+.venv/
+backend/.venv/
+backend/.env
+.env
+*.log
+__pycache__/
+.vercel/
+.vercel
+.env.vercel
+.vscode/
+*.zip
+*.docx
+laporan/
+Laporan/

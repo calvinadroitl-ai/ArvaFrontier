@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" fill="none">
+  <defs>
+    <radialGradient id="tt-body" cx="38%" cy="52%" r="68%" fx="34%" fy="56%">
+      <stop offset="0%" stop-color="#F2FF4F" />
+      <stop offset="34%" stop-color="#D4FA2E" />
+      <stop offset="68%" stop-color="#84DE1E" />
+      <stop offset="100%" stop-color="#45B415" />
+    </radialGradient>
+    <linearGradient id="tt-top-sheen" x1="20%" y1="0%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#D8F94C" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#8CE222" stop-opacity="0" />
+      <stop offset="100%" stop-color="#2F8E10" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="tt-fold" x1="18%" y1="22%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#5B851D" />
+      <stop offset="48%" stop-color="#385712" />
+      <stop offset="100%" stop-color="#243B0B" />
+    </linearGradient>
+    <linearGradient id="tt-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FF78" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#3AA612" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <!-- Folded underside curve on bottom-left -->
+  <path
+    d="M34 166
+       C34 191, 51 204, 72 203
+       C89 202, 104 189, 117 175
+       C101 159, 86 144, 65 144
+       C46 144, 34 152, 34 166 Z"
+    fill="url(#tt-fold)"
+  />
+
+  <!-- Main domed mascot body with sweeping bottom wave -->
+  <path
+    d="M34 167
+       L34 84
+       C34 44, 63 16, 100 16
+       C137 16, 166 44, 166 84
+       L166 174
+       C166 192, 155 201, 139 201
+       C121 201, 106 184, 92 168
+       C80 154, 69 144, 55 144
+       C42 144, 34 154, 34 167 Z"
+    fill="url(#tt-body)"
+  />
+
+  <!-- Subtle 3D shading overlay -->
+  <path
+    d="M34 167
+       L34 84
+       C34 44, 63 16, 100 16
+       C137 16, 166 44, 166 84
+       L166 174
+       C166 192, 155 201, 139 201
+       C121 201, 106 184, 92 168
+       C80 154, 69 144, 55 144
+       C42 144, 34 154, 34 167 Z"
+    fill="url(#tt-top-sheen)"
+    stroke="url(#tt-rim)"
+    stroke-width="1.2"
+  />
+
+  <!-- Eyes and smile -->
+  <circle cx="85" cy="70" r="6.4" fill="#0D1608" />
+  <circle cx="115" cy="70" r="6.4" fill="#0D1608" />
+  <path
+    d="M92.5 80.5 Q100 89 107.5 80.5"
+    stroke="#0D1608"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>
